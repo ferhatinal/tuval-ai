@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "react-grid-layout/css/styles.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+.canvas-dots-dark {
+  background-color: #020617;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.canvas-dots-light {
+  background-color: #f8fafc;
+  background-image: radial-gradient(rgba(100, 116, 139, 0.22) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth custom resize handle */
+.react-grid-item > .react-resizable-handle.react-resizable-handle-se {
+  bottom: 4px;
+  right: 4px;
+  width: 18px;
+  height: 18px;
+  cursor: se-resize;
+  opacity: 0.45;
+  transition: opacity 150ms ease;
+}
+
+.react-grid-item:hover > .react-resizable-handle.react-resizable-handle-se {
+  opacity: 0.95;
+}
+
+.react-grid-item > .react-resizable-handle::after {
+  border-right: 2px solid rgba(148, 163, 184, 0.8) !important;
+  border-bottom: 2px solid rgba(148, 163, 184, 0.8) !important;
+  width: 7px !important;
+  height: 7px !important;
+  right: 4px !important;
+  bottom: 4px !important;
+}
+
+.react-grid-item.react-grid-placeholder {
+  background: rgba(99, 102, 241, 0.18) !important;
+  border: 1.5px dashed rgba(99, 102, 241, 0.7) !important;
+  border-radius: 1rem !important;
+  opacity: 1 !important;
+}

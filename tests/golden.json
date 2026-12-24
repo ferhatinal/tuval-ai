@@ -1,0 +1,79 @@
+[
+  {
+    "id": "G01",
+    "intent": "Final sınavıma geri sayım koy 2027-01-15",
+    "expected": {
+      "type": "countdown",
+      "targetPrefix": "2027-01-15"
+    }
+  },
+  {
+    "id": "G02",
+    "intent": "Bugünkü yapılacaklarım",
+    "expected": {
+      "type": "todo"
+    }
+  },
+  {
+    "id": "G03",
+    "intent": "İstanbul hava durumu",
+    "expected": {
+      "type": "weather",
+      "city": "İstanbul"
+    }
+  },
+  {
+    "id": "G04",
+    "intent": "Tokyo dünya saati ekle",
+    "expected": {
+      "type": "clock",
+      "timezone": "Asia/Tokyo"
+    }
+  },
+  {
+    "id": "G05",
+    "intent": "Toplantı notu: Yarın saat 10:00 demo provası yapılacak",
+    "expected": {
+      "type": "note"
+    }
+  },
+  {
+    "id": "G06",
+    "intent": "Hızlı bağlantılar kutusu ekle GitHub ve YouTube",
+    "expected": {
+      "type": "link"
+    }
+  },
+  {
+    "id": "G07",
+    "intent": "Haftalık çalışma saatleri grafiği çiz",
+    "expected": {
+      "type": "chart",
+      "chartType": "bar"
+    }
+  },
+  {
+    "id": "G08",
+    "intent": "25 dakikalık pomodoro odaklanma sayacı",
+    "expected": {
+      "type": "pomodoro",
+      "workMinutes": 25
+    }
+  },
+  {
+    "id": "G09",
+    "intent": "Haftalık alışkanlık takibi ekle",
+    "expected": {
+      "type": "habit"
+    }
+  },
+  {
+    "id": "G10",
+    "intent": "Haftalık harcama çizgi grafiği mor renk",
+    "expected": {
+      "type": "chart",
+      "chartType": "line",
+      "accent": "violet"
+    }
+  }
+]
